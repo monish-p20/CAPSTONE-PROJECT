@@ -32,7 +32,6 @@
         <a class="button button-primary" href="#packages">Explore Packages</a>
       </div>
     </section>
-
     <section class="search-section container" aria-label="Find a trip">
       <form class="search-panel" action="#packages" method="get">
         <div class="field">
@@ -61,7 +60,6 @@
         <button class="button button-dark" type="submit">Find Trips</button>
       </form>
     </section>
-
     <section class="section container" id="destinations">
       <div class="section-heading">
         <div>
@@ -89,7 +87,6 @@
         </article>
       </div>
     </section>
-
     <section class="packages-section" id="packages">
       <div class="container section">
         <div class="section-heading">
@@ -130,7 +127,6 @@
         </div>
       </div>
     </section>
-
     <section class="about-section section container" id="about">
       <div class="about-image">
         <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1000&q=85" alt="Travel essentials including a map and camera">
@@ -148,7 +144,6 @@
         <a class="button button-primary" href="#contact">Plan Your Holiday</a>
       </div>
     </section>
-
     <section class="testimonial-section">
       <div class="container testimonial">
         <p class="eyebrow">TRAVELLER STORIES</p>
@@ -156,7 +151,6 @@
         <p class="reviewer">— A happy WanderWay traveller</p>
       </div>
     </section>
-
     <section class="section container contact-section" id="contact">
       <div class="contact-intro">
         <p class="eyebrow">LET'S PLAN YOUR NEXT TRIP</p>
